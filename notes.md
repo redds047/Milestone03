@@ -7,7 +7,7 @@ Sections 1–5 are from Milestone 02. Sections 6–10 were added in Milestone 03
 Inherited red-green color blindness affects about **1 in 12 men and 1 in 200 women**, and red-green is by far the most common type. Flags are a good test case because they rely only on color and simple shapes, and many use red and green together.
 
 
-## 1. Where the data comes from, and why these sources
+ #1. Where the data comes from, and why these sources
 
 ### Flag images: `hampusborgos/country-flags` (255 SVG files)
 - **Choice of data set:** it covers every country and territory (255 flags), every file is named by its ISO country code (which makes joining to other data reliable), and the maintainers match each flag to the country's official specification.
